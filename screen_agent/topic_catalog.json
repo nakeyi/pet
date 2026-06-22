@@ -1,0 +1,98 @@
+[
+  {
+    "id": "topic_101",
+    "title": "for 循环基础",
+    "anchors": ["for", "for循环", "for 循环", "循环基础"],
+    "prerequisites": ["变量", "条件判断"],
+    "related_topics": ["while 循环", "嵌套循环"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_101"},
+      {"type": "article", "target": "for-loop-basics"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  },
+  {
+    "id": "topic_102",
+    "title": "while 循环",
+    "anchors": ["while", "while循环", "while 循环"],
+    "prerequisites": ["变量", "条件判断"],
+    "related_topics": ["for 循环基础", "循环控制"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_102"},
+      {"type": "article", "target": "while-loop-basics"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  },
+  {
+    "id": "topic_103",
+    "title": "条件判断",
+    "anchors": ["if", "条件判断", "分支", "判断"],
+    "prerequisites": ["变量"],
+    "related_topics": ["for 循环基础", "while 循环"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_103"},
+      {"type": "article", "target": "conditional-branching"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  },
+  {
+    "id": "topic_104",
+    "title": "变量",
+    "anchors": ["变量", "var", "let", "const"],
+    "prerequisites": [],
+    "related_topics": ["条件判断", "函数"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_104"},
+      {"type": "article", "target": "variables"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  },
+  {
+    "id": "topic_105",
+    "title": "函数",
+    "anchors": ["函数", "function", "方法"],
+    "prerequisites": ["变量"],
+    "related_topics": ["参数", "返回值"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_105"},
+      {"type": "article", "target": "functions"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  },
+  {
+    "id": "topic_106",
+    "title": "数组",
+    "anchors": ["数组", "array", "list"],
+    "prerequisites": ["变量"],
+    "related_topics": ["循环", "遍历"],
+    "resource_targets": [
+      {"type": "topic", "target": "topic_106"},
+      {"type": "article", "target": "arrays"}
+    ],
+    "template_refs": [
+      "tpl_micro_choice_core",
+      "tpl_micro_fill_title",
+      "tpl_micro_short_apply"
+    ]
+  }
+]

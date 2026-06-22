@@ -1,0 +1,10 @@
+Pillow
+PySide6
+playwright
+paddleocr
+python-docx
+python-pptx
+pypdf
+pymupdf
+mypy
+ruff

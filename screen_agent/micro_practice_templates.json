@@ -1,0 +1,47 @@
+[
+  {
+    "id": "tpl_micro_choice_core",
+    "type": "choice",
+    "title": "核心规则确认",
+    "difficulty": 1,
+    "priority": 10,
+    "stem_template": "关于「{{topic_title}}」，下面哪个做法更适合先完成这道微型练习？",
+    "options_template": [
+      {"key": "A", "text": "先理解{{topic_title}}的核心规则"},
+      {"key": "B", "text": "直接跳到最后答案"},
+      {"key": "C", "text": "忽略前置知识"},
+      {"key": "D", "text": "随机选择一个选项"}
+    ],
+    "answer_mode": "choice_key",
+    "answer_value": "A",
+    "answer_keywords": ["核心规则", "前置知识", "边界条件"],
+    "analysis_template": "先抓核心概念，再看前置知识和边界条件。",
+    "tags": ["基础", "概念确认"]
+  },
+  {
+    "id": "tpl_micro_fill_title",
+    "type": "fill",
+    "title": "知识点填空",
+    "difficulty": 1,
+    "priority": 8,
+    "stem_template": "请填写当前知识点名称：{{topic_title}}",
+    "answer_mode": "text",
+    "answer_template": "{{topic_title}}",
+    "answer_keywords": ["{{topic_title}}", "核心规则", "前置知识"],
+    "analysis_template": "先把知识点名称对齐，再回忆它的关键规则。",
+    "tags": ["基础", "回忆"]
+  },
+  {
+    "id": "tpl_micro_short_apply",
+    "type": "short",
+    "title": "核心判断简答",
+    "difficulty": 2,
+    "priority": 6,
+    "stem_template": "请用一句话说明「{{topic_title}}」的核心判断点，并至少提到一个前置知识。",
+    "answer_mode": "text",
+    "answer_template": "先理解{{topic_title}}的核心规则，并结合前置知识与边界条件来判断。",
+    "answer_keywords": ["{{topic_title}}", "核心规则", "前置知识", "边界条件"],
+    "analysis_template": "简答题只要求抓住核心判断点，不需要展开太多细节。",
+    "tags": ["理解", "应用"]
+  }
+]

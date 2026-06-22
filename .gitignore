@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+
+# Editor / workspace metadata
+.obsidian/
+.agents/
+.playwright-cli/
+
+# Logs and temporary files
+*.log
+*.err
+*.out
+tmp_*
+_run_screen_agent.*
+_screen_agent.*
+_tmp_*
+tmp_*/
+_tmp_*/
+_pip_diag/
+*.tmp
+tmp_readonly_probe.txt
+run_*.pyc
+
+# Generated outputs and screenshots
+output/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pdf
+_tmp_ui_demo.html
+knowledge_mapping/cap_*.json
+screen_agent/_answer_feedback_state.json
+screen_agent/overlay_state.json
+
+# Local knowledge base and content exports
+知识库/
+00-索引/
+01-项目计划/
+02-项目日志/
+03-提示词库/
+99-归档/
+tmp_cli_verify/
+tmp_kb_sample/
+tmp_kb_sample_debug/
+tmp_kb_sample_fix/
+tmp_kb_utf8_verify/
+tmp_validate_course_output/
+tmp_validate_final_output/
+tmp_validate_pdf_course/
